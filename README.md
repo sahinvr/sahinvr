@@ -4,6 +4,14 @@ Software engineer building reliable local-first AI tools, audio runtimes, and ph
 
 ## Featured Projects
 
+### [VeriDiff (`sahinvr/veridiff`)](https://github.com/sahinvr/veridiff) · [v0.1.12 Release →](https://github.com/sahinvr/veridiff/releases/tag/v0.1.12)
+Local-first, zero-Docker, 3-layer hybrid hallucination verification and regression `eval diff` engine — **Python · ONNX Runtime · FastAPI · Pydantic v2 · SQLite**
+
+Key highlights:
+- Built a **3-layer verification pipeline** combining deterministic EN/TR context-scoped numeric/date/unit checks (`0 ms`, `$0`), quantized CPU ONNX NLI (`en` **`419.9 MB`** peak RSS, `en_accurate` **`503.7 MB`**, `multilingual`/TR **`696.5 MB`** — zero PyTorch or Node.js required), and an optional selective LLM Judge (**OFF by default**; live-validated with `gemini-2.5-flash`).
+- Proved **cost–accuracy Pareto savings** under strict zero-leakage `dev`/`test` isolation (`RAGTruth`, `HaluEval`, `tr_field_28`): **60–89% lower LLM cost** vs. LLM-only while achieving **`0.772` AUROC / `0.069` Claim ECE** (`en_accurate`) and **`0.697` Resp Macro-F1** (`en`, `T=2.5`) on held-out `RAGTruth`.
+- Shipped local SQLite `@trace` capture with `--redact-pii`, CLI `veridiff eval diff` CI regression gates (`expected_verdict`-aware, exit code `1`), an embedded zero-Node Split-Pane FastAPI Web UI, and Python 3.11/3.12 GitHub Actions CI (`152` offline/concurrency tests, `93.1%` coverage, `mypy --strict`, `ruff`, clean-venv `.whl` smoke test).
+
 ### [StrataScan (`sahinvr/stratascan`)](https://github.com/sahinvr/stratascan) · [v0.3.5 Release →](https://github.com/sahinvr/stratascan/releases/tag/v0.3.5)
 Physics-informed near-surface seismic first-break picking (P & SH), 1D/2D refraction inversion, harmonic Vs30, and deterministic TBDY 2018 geotechnical reporting — **Python · FastAPI · LightGBM · Streamlit · Docker**
 
