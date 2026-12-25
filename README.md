@@ -2,6 +2,8 @@
 
 Software engineer building reliable local-first AI tools, audio runtimes, and physics-informed Python applications.
 
+[GitHub](https://github.com/sahinvr) · [LinkedIn](https://www.linkedin.com/in/veysel-rojhat-sahin/)
+
 ## Featured Projects
 
 ### [VeriDiff (`sahinvr/veridiff`)](https://github.com/sahinvr/veridiff) · [v0.1.12 Release →](https://github.com/sahinvr/veridiff/releases/tag/v0.1.12)
