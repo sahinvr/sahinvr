@@ -1,10 +1,18 @@
 # Hi, I'm Veysel Rojhat Şahin
 
-Software engineer building reliable local-first AI tools, audio runtimes, and physics-informed Python applications.
+ITU Geophysical Engineering student (Jun 2027) building reliable local-first AI tools, RAG/eval engines, and Python backend applications.
 
-[GitHub](https://github.com/sahinvr) · [LinkedIn](https://www.linkedin.com/in/veysel-rojhat-sahin/)
+[GitHub](https://github.com/sahinvr) · [LinkedIn](https://www.linkedin.com/in/veysel-rojhat-sahin/) · [ScopeRAG Live Demo](https://scoperag-demo.onrender.com)
 
 ## Featured Projects
+
+### [ScopeRAG (`sahinvr/scoperag`)](https://github.com/sahinvr/scoperag) · [v0.1.6 Release →](https://github.com/sahinvr/scoperag/releases/tag/v0.1.6) · [Live Demo →](https://scoperag-demo.onrender.com)
+Production-grade RBAC & version-aware hybrid RAG search and Q&A engine — **Python · FastAPI · PostgreSQL (RLS, pgvector, FTS) · ONNX Runtime · Docker**
+
+Key highlights:
+- Engineered database-level **PostgreSQL Row-Level Security (RLS)** so role permissions (`public`, `engineering`, `admin`) and active document versions (`v1 → v2`) are enforced inside PostgreSQL before retrieval, with grounded SSE streaming, inline citations, and confidence-gated abstention.
+- Validated on a **50-case enterprise safety suite** (**`0/10` unauthorized role leaks**, **`0/10` outdated version leaks**, **`1.00` abstention F1**, **`287.8 MB` eval peak RSS**), external BEIR retrieval benchmarks (`NFCorpus`, `SciFact`), and offline `VeriDiff` faithfulness checks.
+- Shipped a zero-Node Split-Pane Web UI, idempotent demo seeder, Render Blueprint + Neon TLS deployment, and GitHub Actions CI (`76` unit + `7` live PostgreSQL integration tests, `92.79%` coverage, `mypy --strict`, `ruff`).
 
 ### [VeriDiff (`sahinvr/veridiff`)](https://github.com/sahinvr/veridiff) · [v0.1.12 Release →](https://github.com/sahinvr/veridiff/releases/tag/v0.1.12)
 Local-first, zero-Docker, 3-layer hybrid hallucination verification and regression `eval diff` engine — **Python · ONNX Runtime · FastAPI · Pydantic v2 · SQLite**
