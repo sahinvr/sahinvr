@@ -1,6 +1,6 @@
 # Hi, I'm Veysel Rojhat Şahin
 
-ITU Geophysical Engineering student (Jun 2027) building reliable local-first AI tools, RAG/eval engines, and Python backend applications.
+ITU Geophysical Engineering student (May 2027) building reliable local-first AI tools, RAG/eval engines, and Python backend applications.
 
 [GitHub](https://github.com/sahinvr) · [LinkedIn](https://www.linkedin.com/in/veysel-rojhat-sahin/) · [ScopeRAG Live Demo](https://scoperag-demo.onrender.com)
 
